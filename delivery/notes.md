@@ -1,5 +1,5 @@
-Tap the character card to start a constellation tour. The guide now clears aurora, decorative stars and unrelated lines while a pattern is highlighted. Tap again to bring back the full sky.
+Tap a companion card after dark to trace a constellation. Each pattern now has its own clue. The crew has new lines in English and Spanish, and the forecast points out changes in rain, wind and temperature over the next few hours.
 
-Downloaded updates can now appear when you return to a running Earthy screen. Choosing Later suppresses immediate repeat prompts. Installation still requires your approval.
+Jump straight to Today, Week, Details, Journal or Places. All five landscapes have new artwork, including a rebuilt lighthouse that stays clear of the temperature in wide widgets. Open the Journal to collect stamps or save an animated postcard.
 
-This signed preview installs alongside the original Earthy. If you use a version before 2.8, install this APK manually once. Auto-download is optional in Your places → App updates.
+This release updates Earthy previews signed with the same certificate. To download future releases automatically, open Places → Settings → App updates. Android will ask you to approve installation.
