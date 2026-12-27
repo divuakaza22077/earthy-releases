@@ -1,5 +1,5 @@
-Tap the companion card under the hourly chart to turn on the constellation tour. A companion points out visible patterns, gives their names, heights and compass directions, and highlights the stars. Tap again to stop.
+Tap the character card to start a constellation tour. The guide now clears aurora, decorative stars and unrelated lines while a pattern is highlighted. Tap again to bring back the full sky.
 
-Auroras now appear in 30-minute windows every three hours when conditions allow. This patch also restores scheduled update checks if Android removes the job.
+Downloaded updates can now appear when you return to a running Earthy screen. Choosing Later suppresses immediate repeat prompts. Installation still requires your approval.
 
-This signed preview installs alongside the original Earthy app. Enable optional downloads under Your places → App updates. Android asks for confirmation before installation.
+This signed preview installs alongside the original Earthy. If you use a version before 2.8, install this APK manually once. Auto-download is optional in Your places → App updates.
